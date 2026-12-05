@@ -22,16 +22,12 @@ I build full-stack products **from the database to the screen**: Spring Boot API
 
 ### `$ ls ~/projects --best`
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/ksp1510/Verse-Studio"><img src="assets/verse-studio.svg" alt="Verse Studio: an AI creative studio for poets" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/ksp1510/Job_Tracker_App"><img src="assets/careertrackr.svg" alt="CareerTrackr: a job search tracker with résumé intelligence" width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/ksp1510/loan_application_tracker_app"><img src="assets/loan-tracker.svg" alt="Loan Application Tracker: built from inside a lending business" width="100%"></a></td>
-    <td width="50%"><a href="https://github.com/ksp1510/stack-auth"><img src="assets/auth-stack.svg" alt="Auth Stack: one sign-in SDK across every front-end framework" width="100%"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ksp1510/Verse-Studio"><img src="assets/verse-studio.svg" alt="Verse Studio: an AI creative studio for poets" width="49%"></a>
+  <a href="https://github.com/ksp1510/Job_Tracker_App"><img src="assets/careertrackr.svg" alt="CareerTrackr: a job search tracker with résumé intelligence" width="49%"></a>
+  <a href="https://github.com/ksp1510/loan_application_tracker_app"><img src="assets/loan-tracker.svg" alt="Loan Application Tracker: built from inside a lending business" width="49%"></a>
+  <a href="https://github.com/ksp1510/stack-auth"><img src="assets/auth-stack.svg" alt="Auth Stack: one sign-in SDK across every front-end framework" width="49%"></a>
+</p>
 
 <details>
 <summary><b>…and a few more</b></summary>
@@ -49,7 +45,7 @@ I build full-stack products **from the database to the screen**: Spring Boot API
 
 ```text
 2026      ●  Building Verse Studio, CareerTrackr and Auth Stack
-2024–25   ●  Financial Services Rep @ AAR Financial: built the Loan Application Tracker on the side of the job
+2024–25   ●  Financial Services Rep @ AAR Financial: built the team's Loan Application Tracker
 2023      ●  AWS Certified Developer – Associate
 2022–24   ●  Full Stack Developer @ Next Level Soft: an LMS for 50–200 users, Spring Boot + Angular on AWS
 2022      ●  Software Developer Intern @ G9 Sigma
